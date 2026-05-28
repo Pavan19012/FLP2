@@ -17,7 +17,9 @@ def add(a,b):
 @app.route("/sub/<int:c>/<int:d>")
 def sub(c,d):
    return f"The subtraction of two no.s is{c-d}"
-
+@app.route("/multi/<int:e>/<int:o>")
+def multi(e,o):
+   return f"The multiplication of 2 no.s {e*o}"
    
 
  
